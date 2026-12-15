@@ -28,8 +28,11 @@ O nome do arquivo é o `id` do driver (32 letras/números minúsculos) seguido d
 }
 ```
 
-Copie esses campos do próprio arquivo do driver. Entre um driver e outro vai uma vírgula
-(depois do `}`), e não vai vírgula depois do último.
+Copie esses campos do próprio arquivo do driver. Opcional: `"descricao": "..."` (aparece na loja).
+
+Entre um driver e outro vai uma vírgula (depois do `}`), e não vai vírgula depois do último.
+Se uma entrada tiver erro, só ela some da loja; se o arquivo inteiro tiver erro (ex.: vírgula
+sobrando), as centrais mostram o aviso "erro de escrita" até ele ser corrigido.
 
 ## Publicar um driver novo
 
