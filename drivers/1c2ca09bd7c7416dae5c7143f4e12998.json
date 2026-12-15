@@ -1,0 +1,336 @@
+{
+  "formato": 1,
+  "id": "1c2ca09bd7c7416dae5c7143f4e12998",
+  "nome": "teste tv",
+  "fabricante": "LG",
+  "tipo": "tv",
+  "modelos": [],
+  "versao": "1.0.3",
+  "data": "2026-12-11",
+  "autor": "",
+  "descricao": "",
+  "tempo_ligar_ms": 8000,
+  "opcoes_tipo": {
+    "entradas_hdmi": 4
+  },
+  "transportes": {
+    "ir": {
+      "frequencia_hz": 38000
+    },
+    "ip": {
+      "protocolo": "lg_webos"
+    }
+  },
+  "comandos": [
+    {
+      "nome": "power_on",
+      "rotulo": "Ligar",
+      "ir": {
+        "protocolo": "nec",
+        "endereco": 64260,
+        "comando": 63240,
+        "repeticoes": 1
+      }
+    },
+    {
+      "nome": "power_off",
+      "rotulo": "Desligar",
+      "ip": {
+        "acao": "power_off"
+      }
+    },
+    {
+      "nome": "hdmi1",
+      "rotulo": "HDMI 1",
+      "ip": {
+        "acao": "hdmi1"
+      }
+    },
+    {
+      "nome": "hdmi2",
+      "rotulo": "HDMI 2",
+      "ip": {
+        "acao": "hdmi2"
+      }
+    },
+    {
+      "nome": "hdmi3",
+      "rotulo": "HDMI 3",
+      "ip": {
+        "acao": "hdmi3"
+      }
+    },
+    {
+      "nome": "hdmi4",
+      "rotulo": "HDMI 4",
+      "ip": {
+        "acao": "hdmi4"
+      }
+    },
+    {
+      "nome": "input_tv",
+      "rotulo": "TV (antena/cabo)",
+      "ip": {
+        "acao": "input_tv"
+      }
+    },
+    {
+      "nome": "volume_up",
+      "rotulo": "Volume +",
+      "ip": {
+        "acao": "volume_up"
+      }
+    },
+    {
+      "nome": "volume_down",
+      "rotulo": "Volume −",
+      "ip": {
+        "acao": "volume_down"
+      }
+    },
+    {
+      "nome": "mute_on",
+      "rotulo": "Mudo: ativar",
+      "ip": {
+        "acao": "mute_on"
+      }
+    },
+    {
+      "nome": "mute_off",
+      "rotulo": "Mudo: desativar",
+      "ip": {
+        "acao": "mute_off"
+      }
+    },
+    {
+      "nome": "channel_up",
+      "rotulo": "Canal +",
+      "ip": {
+        "acao": "channel_up"
+      }
+    },
+    {
+      "nome": "channel_down",
+      "rotulo": "Canal −",
+      "ip": {
+        "acao": "channel_down"
+      }
+    },
+    {
+      "nome": "digit_0",
+      "rotulo": "Número 0",
+      "ip": {
+        "acao": "digit_0"
+      }
+    },
+    {
+      "nome": "digit_1",
+      "rotulo": "Número 1",
+      "ip": {
+        "acao": "digit_1"
+      }
+    },
+    {
+      "nome": "digit_2",
+      "rotulo": "Número 2",
+      "ip": {
+        "acao": "digit_2"
+      }
+    },
+    {
+      "nome": "digit_3",
+      "rotulo": "Número 3",
+      "ip": {
+        "acao": "digit_3"
+      }
+    },
+    {
+      "nome": "digit_4",
+      "rotulo": "Número 4",
+      "ip": {
+        "acao": "digit_4"
+      }
+    },
+    {
+      "nome": "digit_5",
+      "rotulo": "Número 5",
+      "ip": {
+        "acao": "digit_5"
+      }
+    },
+    {
+      "nome": "digit_6",
+      "rotulo": "Número 6",
+      "ip": {
+        "acao": "digit_6"
+      }
+    },
+    {
+      "nome": "digit_7",
+      "rotulo": "Número 7",
+      "ip": {
+        "acao": "digit_7"
+      }
+    },
+    {
+      "nome": "digit_8",
+      "rotulo": "Número 8",
+      "ip": {
+        "acao": "digit_8"
+      }
+    },
+    {
+      "nome": "digit_9",
+      "rotulo": "Número 9",
+      "ip": {
+        "acao": "digit_9"
+      }
+    },
+    {
+      "nome": "up",
+      "rotulo": "Cima",
+      "ip": {
+        "acao": "up"
+      }
+    },
+    {
+      "nome": "down",
+      "rotulo": "Baixo",
+      "ip": {
+        "acao": "down"
+      }
+    },
+    {
+      "nome": "left",
+      "rotulo": "Esquerda",
+      "ip": {
+        "acao": "left"
+      }
+    },
+    {
+      "nome": "right",
+      "rotulo": "Direita",
+      "ip": {
+        "acao": "right"
+      }
+    },
+    {
+      "nome": "ok",
+      "rotulo": "OK / Enter",
+      "ip": {
+        "acao": "ok"
+      }
+    },
+    {
+      "nome": "back",
+      "rotulo": "Voltar",
+      "ip": {
+        "acao": "back"
+      }
+    },
+    {
+      "nome": "home",
+      "rotulo": "Início (Home)",
+      "ip": {
+        "acao": "home"
+      }
+    },
+    {
+      "nome": "menu",
+      "rotulo": "Menu",
+      "ip": {
+        "acao": "menu"
+      }
+    },
+    {
+      "nome": "exit",
+      "rotulo": "Sair",
+      "ip": {
+        "acao": "exit"
+      }
+    },
+    {
+      "nome": "info",
+      "rotulo": "Informações",
+      "ip": {
+        "acao": "info"
+      }
+    },
+    {
+      "nome": "play",
+      "rotulo": "Play",
+      "ip": {
+        "acao": "play"
+      }
+    },
+    {
+      "nome": "pause",
+      "rotulo": "Pausa",
+      "ip": {
+        "acao": "pause"
+      }
+    },
+    {
+      "nome": "stop",
+      "rotulo": "Parar",
+      "ip": {
+        "acao": "stop"
+      }
+    },
+    {
+      "nome": "rewind",
+      "rotulo": "Retroceder",
+      "ip": {
+        "acao": "rewind"
+      }
+    },
+    {
+      "nome": "fast_forward",
+      "rotulo": "Avançar",
+      "ip": {
+        "acao": "fast_forward"
+      }
+    },
+    {
+      "nome": "app_netflix",
+      "rotulo": "Netflix",
+      "ir": {
+        "protocolo": "nec",
+        "endereco": 64260,
+        "comando": 43350,
+        "repeticoes": 1
+      },
+      "ip": {
+        "acao": "app_netflix"
+      }
+    },
+    {
+      "nome": "app_youtube",
+      "rotulo": "YouTube",
+      "ip": {
+        "acao": "app_youtube"
+      }
+    },
+    {
+      "nome": "app_prime_video",
+      "rotulo": "Prime Video",
+      "ip": {
+        "acao": "app_prime_video"
+      }
+    },
+    {
+      "nome": "app_disney",
+      "rotulo": "Disney+",
+      "ip": {
+        "acao": "app_disney"
+      }
+    },
+    {
+      "nome": "app_globoplay",
+      "rotulo": "Globoplay",
+      "ip": {
+        "acao": "app_globoplay"
+      }
+    }
+  ]
+}

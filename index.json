@@ -1,3 +1,12 @@
 {
-  "drivers": []
+  "drivers": [
+    {
+      "id": "1c2ca09bd7c7416dae5c7143f4e12998",
+      "nome": "teste tv",
+      "fabricante": "LG",
+      "tipo": "tv",
+      "modelos": [],
+      "versao": "1.0.3"
+    }
+  ]
 }
